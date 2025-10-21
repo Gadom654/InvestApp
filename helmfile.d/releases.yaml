@@ -1,0 +1,39 @@
+releases:
+- name: ingress-nginx
+namespace: ingress-nginx
+chart: ingress-nginx/ingress-nginx
+version: "4.0.0"
+values:
+- ./charts/ingress-values.yaml
+
+
+- name: harbor
+namespace: harbor
+chart: harbor/harbor
+version: "2.7.0"
+values:
+- ./charts/harbor-values.yaml
+
+
+- name: jenkins
+namespace: jenkins
+chart: jenkinsci/jenkins
+version: "4.7.0"
+values:
+- ./charts/jenkins-values.yaml
+
+
+- name: argocd
+namespace: argocd
+chart: argo/argo-cd
+version: "5.0.0"
+values:
+- ./charts/argocd-values.yaml
+
+
+- name: kube-prometheus-stack
+namespace: monitoring
+chart: prometheus-community/kube-prometheus-stack
+version: "45.4.0"
+values:
+- ./charts/monitoring-values.yaml

@@ -1,0 +1,56 @@
+expose:
+type: nodePort
+tls:
+enabled: false
+
+
+externalURL: "http://harbor.local"
+
+
+harborAdminPassword: "Harbor12345"
+
+
+persistence:
+enabled: false
+
+
+core:
+resources:
+requests:
+memory: "256Mi"
+cpu: "200m"
+limits:
+memory: "768Mi"
+cpu: "500m"
+
+
+jobservice:
+resources:
+requests:
+memory: "128Mi"
+cpu: "100m"
+limits:
+memory: "512Mi"
+cpu: "300m"
+
+
+postgresql:
+enabled: true
+resources:
+requests:
+memory: "128Mi"
+cpu: "100m"
+limits:
+memory: "256Mi"
+cpu: "200m"
+
+
+redis:
+enabled: true
+resources:
+requests:
+memory: "64Mi"
+cpu: "50m"
+limits:
+memory: "128Mi"
+cpu: "150m"

@@ -1,0 +1,23 @@
+prometheus:
+prometheusSpec:
+resources:
+requests:
+memory: "256Mi"
+cpu: "200m"
+limits:
+memory: "768Mi"
+cpu: "500m"
+retention: "24h"
+scrapeInterval: "60s"
+
+
+grafana:
+resources:
+requests:
+memory: "128Mi"
+cpu: "100m"
+limits:
+memory: "256Mi"
+cpu: "250m"
+persistence:
+enabled: false

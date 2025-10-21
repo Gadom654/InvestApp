@@ -1,0 +1,21 @@
+repositories:
+- name: ingress-nginx
+url: https://kubernetes.github.io/ingress-nginx
+- name: argo
+url: https://argoproj.github.io/argo-helm
+- name: jenkinsci
+url: https://charts.jenkins.io
+- name: harbor
+url: https://helm.goharbor.io
+- name: prometheus-community
+url: https://prometheus-community.github.io/helm-charts
+- name: grafana
+url: https://grafana.github.io/helm-charts
+
+
+helmfiles:
+- path: helmfile.d/releases.yaml
+
+
+values:
+- ./charts/common-values.yaml

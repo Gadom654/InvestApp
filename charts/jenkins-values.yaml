@@ -1,0 +1,23 @@
+controller:
+resources:
+requests:
+cpu: "250m"
+memory: "512Mi"
+limits:
+cpu: "1000m"
+memory: "1536Mi"
+javaOpts: -Xmx1024m
+installPlugins:
+- kubernetes:1.29.6
+- workflow-aggregator:2.6
+- credentials-binding:1.27
+- pipeline-utility-steps:2.9.0
+
+
+persistence:
+enabled: false
+
+
+master:
+adminUser: admin
+adminPassword: admin
